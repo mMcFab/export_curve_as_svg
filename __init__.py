@@ -247,7 +247,7 @@ class CURVE_OT_export_svg(bpy.types.Operator, ExportHelper):
     # --- Properties: Projection ---
     global_scale: FloatProperty(
         name="Scale", 
-        default=100.0, 
+        default=1.0, 
         min=0.01,
         description="Scale multiplier for the exported SVG"
     )
